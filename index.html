@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arushi Gopinath — Software Engineering">
+    <title>Arushi Gopinath | Software Engineering</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f7f5ef;
+            color: #283128;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1000px;
+            min-height: 100vh;
+            margin: auto;
+            padding: 40px clamp(24px, 7vw, 80px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 32px;
+        }
+
+        .small {
+            color: #657160;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px 0;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(48px, 9vw, 96px);
+            font-weight: 400;
+            letter-spacing: -0.06em;
+            line-height: 1.05;
+            margin: 20px 0;
+        }
+
+        .intro {
+            max-width: 570px;
+            color: #414d40;
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        .accent {
+            width: 48px;
+            height: 3px;
+            background: #81947c;
+        }
+
+        .status {
+            border-top: 1px solid #cbd1c6;
+            margin-top: 30px;
+            padding-top: 20px;
+        }
+
+        a {
+            color: #354b36;
+            text-underline-offset: 5px;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #354b36;
+            outline-offset: 5px;
+        }
+
+        footer {
+            border-top: 1px solid #cbd1c6;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <span class="brand">ag.</span>
+            <span class="small">Portfolio / 2027</span>
+        </header>
+
+        <main>
+            <p class="small">SOFTWARE ENGINEERING</p>
+
+            <h1>Arushi<br>Gopinath.</h1>
+
+            <div class="accent"></div>
+
+            <p class="intro">
+                Exploring the intersection of dependable software,
+                intelligent systems, and practical solutions
+                to real-world problems.
+            </p>
+
+            <p class="small">
+                Seneca Polytechnic · Expected graduation 2027
+            </p>
+
+            <section class="status">
+                <h2>Currently building.</h2>
+
+                <p class="small">
+                    A new collection of independent engineering
+                    projects and experiments is in development.
+                </p>
+
+                <a href="https://github.com/arushigopinath">
+                    GitHub profile ↗
+                </a>
+            </section>
+        </main>
+
+        <footer class="small">
+            © Arushi Gopinath
+        </footer>
+
+    </div>
+</body>
+</html>
